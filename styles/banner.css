@@ -1,0 +1,40 @@
+
+.bane{
+    background: var(--azul);
+    background-color:rgb(35, 35, 103);
+    text-align: center;
+    color: var(--branco);
+    padding: 2.5em 2em;
+    
+}
+.titulo_2{
+    font-family: var(--fonte-pincipal);
+    font-size: 18px;
+    font-weight: 700;
+
+}
+.paragrafo_1{
+    font-weight: 500;
+    font-family: var(--fonte-pincipal);
+    margin: 1em 0;
+  
+}
+.banner_pesquisa{
+    width:100%;
+    padding: 1em;
+    border: 1px solid var(--branco);
+    border-radius: 24px;
+    background-color: transparent;
+    text-align: center;
+    color: var(--branco);
+    font-size: 14px;
+   
+}
+.banner_pesquisa::placeholder{
+    font-family: var(--fonte-pincipal);
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--branco);
+    background: url("../img/lupa.svg") no-repeat;
+    background-position: .5em;
+}
